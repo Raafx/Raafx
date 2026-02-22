@@ -21,6 +21,8 @@ Currently learning programming and building my logic step by step.
 
 ## 📫 Contact
 - GitHub: https://github.com/Raafx
+- Linkedin: https://www.linkedin.com/in/ahmad-rafi-4b002a2b2/
+- Instagram: https://www.instagram.com/rafisyd?igsh=NXY4MW53M2tpczVy
 
 ---
 Still learning.

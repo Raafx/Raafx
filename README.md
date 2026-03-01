@@ -5,8 +5,8 @@ Currently learning programming and building my logic step by step.
 
 ## 🧠 Currently learning
 - C++
-- Data Structures & Algorithms (basic)
-- Web Development (React Dom)
+- Data Structures & Algorithms (C++)
+- Web Development (Vue, Tailwind, ReactJs)
 - Database (MySQL)
 
 ## 🛠 Tools I use

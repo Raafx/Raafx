@@ -8,6 +8,7 @@ Currently learning programming and building my logic step by step.
 - Data Structures & Algorithms (C++)
 - Web Development (Vue, Tailwind, ReactJs)
 - Database (MySQL)
+- Machine Learning (Scikit-learn, TensorFlow)
 
 ## 🛠 Tools I use
 - VS Code

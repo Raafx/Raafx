@@ -13,6 +13,7 @@ Currently learning programming and building my logic step by step.
 ## 🛠 Tools I use
 - VS Code
 - Git & GitHub
+- Google Collab
 - Windows
 
 ## 🎯 Goals
